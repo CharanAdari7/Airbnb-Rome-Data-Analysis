@@ -1,0 +1,5 @@
+# Dependencies for Airbnb Rome Data Analysis
+numpy
+pandas
+matplotlib
+seaborn
